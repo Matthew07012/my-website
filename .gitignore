@@ -1,0 +1,15 @@
+# Node / build
+node_modules/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Env / logs
+.env
+npm-debug.log
+
+# OneDrive temp files
+~$*
